@@ -16,7 +16,7 @@ module.exports = {
     wd_balance: {
     bank_code: "DANA", // atau bank lain: BCA, BRI, BNI, etc
     destination_number: "0895321308269", // nomor rekening/tujuan
-    destination_name: "Iwa********" // nama pemilik rekening
+    destination_name: "Iwan Sugiharto" // nama pemilik rekening
   }
   },
 
@@ -45,3 +45,4 @@ module.exports = {
   },
 
 };
+
